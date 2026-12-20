@@ -1,0 +1,26 @@
+export const projects = [
+  {
+    id: 'agrimarketcloud',
+    number: '01',
+    name: 'AgriMarketCloud',
+    kind: 'Android application',
+    description: 'An Android agricultural marketplace designed to connect farmers and buyers through a digital platform.',
+    technologies: ['Kotlin', 'Jetpack Compose', 'Supabase', 'PostgreSQL'],
+    highlights: ['Role-based farmer and buyer flows', 'Product management and shopping cart', 'Order management, messaging and notifications'],
+    completed: 'November 2026',
+    href: 'https://github.com/kurabachew-abeje/AgriMarketCloud',
+    preview: 'market',
+  },
+  {
+    id: 'bus-ticket-booking',
+    number: '02',
+    name: 'Bus Ticket Booking System',
+    kind: 'Web application',
+    description: 'A web-based booking application for exploring buses and routes, reserving seats, and managing bookings.',
+    technologies: ['PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS'],
+    highlights: ['Account registration and login', 'Bus and route browsing with seat booking', 'Booking confirmation and admin management'],
+    completed: 'December 2025',
+    href: 'https://github.com/kurabachew-abeje/bus-ticket-booking-system',
+    preview: 'transit',
+  },
+]
